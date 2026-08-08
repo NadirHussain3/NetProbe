@@ -1,0 +1,20 @@
+cat << 'EOF' > .gitignore
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Scan Results (CRITICAL: Do not upload your targets' data)
+*.csv
+netprobe_results.csv
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
+EOF

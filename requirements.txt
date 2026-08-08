@@ -1,0 +1,10 @@
+scapy==2.5.0
+python-nmap==0.7.1
+
+
+Installation Instructions
+To install these dependencies into your Python environment, run:
+
+Bash
+pip install -r requirements.txt
+Note: All other modules used in NetProbe (argparse, sys, socket, csv, logging, ipaddress, and concurrent.futures) are part of the standard Python library and do not require external installation.
